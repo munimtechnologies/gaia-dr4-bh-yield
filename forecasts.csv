@@ -1,0 +1,12 @@
+# Published forecasts of how many dormant black holes (BH + luminous star, astrometric orbits) Gaia DR4 will find.
+# Frozen 2026-11-28 before any DR4 data existed (Gaia DR4 release: 2026-12-02 11:00 UTC). CC BY 4.0. MV2, Munim, Inc.
+# L, U: the forecast range graded by PREREGISTRATION.md section 4. subset: all = every selected candidate;
+# e05_or_f10 = Di Carlo et al.'s subset (e >= 0.5 or M_BH >= 10), see section 4.3. graded: yes / no (reported only).
+id,paper,arxiv,L,U,subset,graded,what the paper says
+N_LOOSE,"Nagarajan, El-Badry, Chawla, Di Carlo, Breivik, Rodriguez, Agrawal, Delfavero, Chatterjee 2025 (PASP)",2502.03527,27,32,all,yes,"30 +2/-3 BH binaries in DR4 with simple S/N cuts (parallax/error > 5, a0/sigma > 5); fiducial dynamical model scaled by 1/8 to DR3; 'probably lower limits'"
+N_CAL,"this work, derived from Nagarajan et al. 2025",2502.03527,10.6,69.6,all,yes,"our band, not the authors': 30 x (Garwood 1-sigma interval of a Poisson mean given the 2 DR3 black holes that set the 1/8 scaling: 0.708-4.638) / 2"
+N_DR3CUTS,"Nagarajan et al. 2025",2502.03527,13,18,all,no,"16 +2/-3 with the stricter DR3 (Halbwachs et al.) cuts; our selection uses the simple cuts, so reported only"
+N_IBE_CHAWLA,"Nagarajan et al. 2025 (Chawla et al. 2022 isolated-binary model)",2502.03527,0,3,all,yes,"1 +2/-1 in DR4 after removing systems younger than 100 Myr; TOO_LOW means this channel alone cannot give the observed number"
+N_IBE_DICARLO,"Nagarajan et al. 2025 (Di Carlo et al. 2024 isolated-binary population)",2502.03527,15,22,all,yes,"18 +4/-3 BH-luminous companion systems detectable in DR4; TOO_LOW means this channel alone cannot give the observed number"
+M_DYN,"Marin Pina, Mapelli, Iorio, Sgalletta 2026 (submitted to A&A)",2610.18601,0.4,112,all,yes,"~1-64 (high metallicity) and ~0.4-48 (low metallicity) dynamically formed dormant BHs; graded on the envelope 0.4 to 64+48; TOO_LOW means this channel alone cannot give the observed number"
+D_SUB,"Di Carlo, Agrawal, Rodriguez, Breivik 2023",2306.13121,61,210,e05_or_f10,yes,"between 61 and 210 detections in the complete DR4 catalogue of detached BH-star binaries with e >= 0.5 or M_BH >= 10 (which only dynamics makes)"

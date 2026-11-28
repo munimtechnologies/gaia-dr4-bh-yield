@@ -1,0 +1,12 @@
+# DR3 dry run of the frozen selection, run by hand on 2026-11-28 (~21:30 UTC) through the Gaia@AIP TAP mirror
+# (https://gaia.aip.de/tap/sync, table gaiadr3.nss_two_body_orbit; ESA's archive was closed for the DR4 changeover).
+# Query (exact text in calibration/README.md): Thiele-Innes a0 computed in ADQL, parallax/error > 5, significance > 5,
+# parallax/error > 20000/P, P < 4000 d, (a0/parallax)^3 / (P/365.25)^2 > 3. Exactly 5 rows came back (TOP 500 asked).
+# f_m: astrometric mass function (Msun), computed with dr4bh.py and checked by hand. CC BY 4.0. Data: ESA/Gaia/DPAC.
+# status: what follow-up showed. Simon et al. 2026 = arXiv:2603.20371 (Magellan RV orbits of DR3 BH/NS candidates).
+source_id,nss_solution_type,period_d,eccentricity,parallax_mas,parallax_error_mas,significance,goodness_of_fit,a0_mas,f_m_msun,clean,status
+6281177228434199296,Orbital,153.94723620655344,0.18008894369908432,4.283042921029034,0.03159349,24.306805,8.046969,5.222968071810499,10.21,yes,"spurious: RV orbit P = 273.4 d, K1 = 15.9 km/s, SB2 with two luminous stars (Simon et al. 2026)"
+4373465352415301632,Orbital,185.7656578920495,0.48893589298452034,2.0954515888832432,0.01745574,13.56551,0.31277087,2.9775164745936613,11.09,yes,"Gaia BH1 (El-Badry et al. 2023), confirmed"
+3640889032890567040,Orbital,1076.2228768889636,0.9528616009619927,9.658611468239817,0.0399548,7.6691723,10.326825,98.31354742715453,121.47,no,"spurious: HD 124273, RV orbit P = 781 d, f(M) = 0.037 Msun (Simon et al. 2026)"
+5870569352746779008,AstroSpectroSB1,1352.2889370485916,0.5323278531135168,0.8591918579064037,0.018293705,39.845856,3.0688643,3.8799628114055875,6.72,yes,"Gaia BH2 (El-Badry et al. 2023; Tanikawa et al. 2023), confirmed"
+4467000291193143808,Orbital,1647.577972447332,0.8795912930679389,0.5581418989054576,0.037366133,6.361479,4.8754497,7.341378434441008,111.84,no,"not a confirmed black hole; implied companion >= 112 Msun with e = 0.88 (not physical for a stellar BH)"
