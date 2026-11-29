@@ -1,0 +1,21 @@
+{
+ "_note": "Release-day job for gaia-dr4-bh-yield with job.py v0.2 (notes/2026-11-29-release-day-robustness.md). File as compete/gaia-dr4-bh/job.json on 2026-12-02 (any time after 03:30 UTC: the job sleeps until 11:30 UTC if started up to 8 h early), set workdir to an empty folder of that run, and drop this _note.",
+ "name": "gaia-dr4-bh-v2",
+ "kind": "compete",
+ "workdir": "<an empty folder in the DR4-day run>",
+ "image": "python:3.12",
+ "setup": [
+  "git clone --depth 1 https://github.com/munimtechnologies/gaia-dr4-bh-yield /tmp/b",
+  "python -c \"import os,shutil; [shutil.copy2(os.path.join('/tmp/b', f), '/work/' + f) for f in os.listdir('/tmp/b') if f.endswith(('.py', '.csv', '.md'))]\""
+ ],
+ "run": [
+  "python -m unittest -v test_dr4bh test_tapclient test_job",
+  "python job.py --data-dir /data --out-dir /out"
+ ],
+ "network": true,
+ "data_urls": [],
+ "data_key": "gaia-dr4-bh",
+ "cpu": 1,
+ "memory_gb": 1,
+ "timeout_minutes": 840
+}
