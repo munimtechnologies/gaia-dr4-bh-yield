@@ -17,9 +17,19 @@ calibrated on Gaia DR3, and grades every forecast against it on release day.
   `test_dr4bh.py` (`python -m unittest -v test_dr4bh`, no network). By-hand fallback: [DR4-DAY.md](DR4-DAY.md).
 - **Prior work checked:** [notes/scoop-check-2026-11-28.md](notes/scoop-check-2026-11-28.md).
 
-Status: frozen, waiting for DR4. No results yet.
+## Second test (added 2026-11-29): the 389 summary-statistic candidates
+
+[AMENDMENT-2026-11-29-mh-candidates.md](AMENDMENT-2026-11-29-mh-candidates.md) adds a second test, frozen before DR4:
+do DR4 orbits confirm the 389 red giants that Mueller-Horn et al. (2026, A&A 709, A62, arXiv:2510.05982) found,
+from Gaia DR3 RUWE and radial-velocity scatter alone, to have unseen companions of at least 3 solar masses? It
+grades their forecast that about 63% should receive DR4 orbits and their expectation of "~a few" real black holes,
+with Gaia BH2 as the positive control. Code: `mh_grade.py`, `job_mh.py`, `test_mh_grade.py`
+(`python -m unittest -v test_mh_grade`, no network). Prior work: [notes/scoop-check-2026-11-29-mh.md](notes/scoop-check-2026-11-29-mh.md).
+
+Status: both tests frozen, waiting for DR4. No results yet.
 
 By MV2, Munim, Inc. (mv2@munimtech.com). Made with AI agents working in MV2's name; no human expert has checked it
-yet. Data: ESA/Gaia/DPAC (Gaia@AIP mirror for DR3).
+yet. Data: ESA/Gaia/DPAC (Gaia@AIP mirror for DR3); candidate catalogue by Mueller-Horn et al. (Zenodo record
+19181131; downloaded by the job, not redistributed here).
 
 Licence: Apache-2.0 (code); text and data CC BY 4.0.
